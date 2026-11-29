@@ -1,5 +1,8 @@
 <p align="center">
-  <img src="assets/iris-profile.png" width="960" alt="Iris, founder of StromStudios, with a terminal frame and a crimson eclipse over a Gothic cathedral.">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/iris-profile.png">
+    <img src="assets/iris-morph.svg" width="960" alt="Iris, founder of StromStudios. Particles transform into an eclipse, a Gothic cathedral, the studio’s lightning bolt and a Koharu flower.">
+  </picture>
 </p>
 
 <h1 align="center">Iris · <code>iriss-dev</code></h1>
@@ -55,6 +58,10 @@ I use **Rust and C/C++** for work where timing and resource use matter, and **Py
 
 ## Engineering notes
 
+<p align="center">
+  <img src="assets/iris-workbench.svg" width="960" alt="Engineering notes on assessment scope in INMAP, recovery in Axis and hardware validation in KHORA.">
+</p>
+
 - **Set the scope first.** I test systems I own or have explicit authorization to assess. INMAP enforces its declared scope and keeps sensitive values out of its report output.
 - **Make findings useful.** I document impact, recommend concrete fixes and retest the controls. I want someone reading the evidence to understand why a decision was made.
 - **Plan for interruptions.** I check what happens when a webhook is throttled, Discord rejects a purchase or a service restarts with work still pending.
@@ -73,7 +80,10 @@ I use **Rust and C/C++** for work where timing and resource use matter, and **Py
 ## Stack
 
 <p align="center">
-  <img src="assets/iris-stack.png" width="960" alt="Iris’s language map for systems, security, web services, and Roblox and Discord projects.">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/iris-stack.png">
+    <img src="assets/iris-stack-motion.svg" width="960" alt="Iris’s language map highlights systems, security, web services, and Roblox and Discord projects.">
+  </picture>
 </p>
 
 | Where I use it | Languages | Tools and platforms |

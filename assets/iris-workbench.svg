@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="360" viewBox="0 0 1440 360" role="img" aria-label="Engineering notes about authorized assessment, service recovery and hardware validation">
+<title>Engineering notes about authorized assessment, service recovery and hardware validation</title>
+<style>
+.still { display: none; }
+@media (prefers-reduced-motion: reduce) {
+  .moving { display: none; }
+  .still { display: inline; }
+}
+</style>
+
+<defs>
+  <linearGradient id="board" x2="1" y2="1"><stop stop-color="#211421"/><stop offset="1" stop-color="#100e19"/></linearGradient>
+  <clipPath id="type"><rect x="61" y="200" width="830" height="74">
+    <animate attributeName="width" dur="5s" repeatCount="indefinite" keyTimes="0;.1;.26;1" values="0;0;830;830"/>
+  </rect></clipPath>
+</defs>
+<rect x="4" y="4" width="1432" height="352" rx="23" fill="url(#board)" stroke="#694657" stroke-width="2"/>
+<path d="M24 64h1392M63 120h1312" stroke="#614453"/>
+<path d="m61 26 9 9-9 9-9-9z" fill="none" stroke="#f0a1ba" stroke-width="2"/>
+<text x="91" y="42" fill="#f7eaf0" font-family="Consolas, 'Liberation Mono', monospace" font-size="22">iriss-dev / workbench</text>
+<text x="66" y="104" fill="#beaebd" font-family="Consolas, 'Liberation Mono', monospace" font-size="20">ENGINEERING NOTES</text>
+<g class="moving">
+  <g opacity="1"><animate attributeName="opacity" dur="15s" repeatCount="indefinite" keyTimes="0.00000;0.30933;0.33333;0.97600;1.00000" values="1;1;0;0;1"/>
+<path d="m79 174 13 11-13 11" fill="none" stroke="#ed9cb8" stroke-width="3"/>
+<text x="112" y="192" fill="#ed9cb8" font-family="Consolas, 'Liberation Mono', monospace" font-size="25">INMAP</text>
+<text x="66" y="249" fill="#f7eaf0" font-family="Georgia, serif" font-size="44" clip-path="url(#type)">Scope before assessment</text>
+<text x="69" y="296" fill="#e6d4e1" font-family="system-ui, sans-serif" font-size="26">Declared targets first. Masked credentials in local reports.</text>
+<rect x="912" y="145" width="454" height="160" rx="15" fill="#25182a" stroke="#56394d"/>
+<path d="M941 191h48" fill="none" stroke="#ed9cb8" stroke-width="2"/>
+<text x="942" y="237" fill="#f7eaf0" font-family="Consolas, 'Liberation Mono', monospace" font-size="22">Network assessment · Python / Rust</text>
+<text x="941" y="276" fill="#beaebd" font-family="Consolas, 'Liberation Mono', monospace" font-size="19">Engineering decision</text></g><g opacity="0"><animate attributeName="opacity" dur="15s" repeatCount="indefinite" keyTimes="0.00000;0.30933;0.33333;0.64267;0.66667;1.00000" values="0;0;1;1;0;0"/>
+<path d="m79 174 13 11-13 11" fill="none" stroke="#c7b6e8" stroke-width="3"/>
+<text x="112" y="192" fill="#c7b6e8" font-family="Consolas, 'Liberation Mono', monospace" font-size="25">AXIS</text>
+<text x="66" y="249" fill="#f7eaf0" font-family="Georgia, serif" font-size="44" clip-path="url(#type)">From evidence to recovery</text>
+<text x="69" y="296" fill="#e6d4e1" font-family="system-ui, sans-serif" font-size="26">Contain disruptive changes. Restore state and keep an audit trail.</text>
+<rect x="912" y="145" width="454" height="160" rx="15" fill="#25182a" stroke="#56394d"/>
+<path d="M941 191h48" fill="none" stroke="#c7b6e8" stroke-width="2"/>
+<text x="942" y="237" fill="#f7eaf0" font-family="Consolas, 'Liberation Mono', monospace" font-size="22">Discord security · StromStudios</text>
+<text x="941" y="276" fill="#beaebd" font-family="Consolas, 'Liberation Mono', monospace" font-size="19">Engineering decision</text></g><g opacity="0"><animate attributeName="opacity" dur="15s" repeatCount="indefinite" keyTimes="0.00000;0.64267;0.66667;0.97600;1.00000" values="0;0;1;1;0"/>
+<path d="m79 174 13 11-13 11" fill="none" stroke="#9dcfd0" stroke-width="3"/>
+<text x="112" y="192" fill="#9dcfd0" font-family="Consolas, 'Liberation Mono', monospace" font-size="25">KHORA</text>
+<text x="66" y="249" fill="#f7eaf0" font-family="Georgia, serif" font-size="44" clip-path="url(#type)">Show the limits of a test</text>
+<text x="69" y="296" fill="#e6d4e1" font-family="system-ui, sans-serif" font-size="26">Record what ran in simulation and what still needs the bench.</text>
+<rect x="912" y="145" width="454" height="160" rx="15" fill="#25182a" stroke="#56394d"/>
+<path d="M941 191h48" fill="none" stroke="#9dcfd0" stroke-width="2"/>
+<text x="942" y="237" fill="#f7eaf0" font-family="Consolas, 'Liberation Mono', monospace" font-size="22">Robotics and firmware · RP2040</text>
+<text x="941" y="276" fill="#beaebd" font-family="Consolas, 'Liberation Mono', monospace" font-size="19">Engineering decision</text></g>
+  <line x1="64" y1="328" x2="64" y2="328" stroke="#9a5676" stroke-opacity=".78" stroke-width="1">
+    <animate attributeName="x2" from="64" to="1366" dur="5s" repeatCount="indefinite"/>
+  </line>
+</g>
+<g class="still">
+<path d="m79 174 13 11-13 11" fill="none" stroke="#ed9cb8" stroke-width="3"/>
+<text x="112" y="192" fill="#ed9cb8" font-family="Consolas, 'Liberation Mono', monospace" font-size="25">INMAP</text>
+<text x="66" y="249" fill="#f7eaf0" font-family="Georgia, serif" font-size="44">Scope before assessment</text>
+<text x="69" y="296" fill="#e6d4e1" font-family="system-ui, sans-serif" font-size="26">Declared targets first. Masked credentials in local reports.</text>
+<rect x="912" y="145" width="454" height="160" rx="15" fill="#25182a" stroke="#56394d"/>
+<path d="M941 191h48" fill="none" stroke="#ed9cb8" stroke-width="2"/>
+<text x="942" y="237" fill="#f7eaf0" font-family="Consolas, 'Liberation Mono', monospace" font-size="22">Network assessment · Python / Rust</text>
+<text x="941" y="276" fill="#beaebd" font-family="Consolas, 'Liberation Mono', monospace" font-size="19">Engineering decision</text></g>
+
+</svg>
