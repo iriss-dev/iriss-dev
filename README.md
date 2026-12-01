@@ -27,22 +27,25 @@ I use **Rust and C/C++** for work where timing and resource use matter, and **Py
 
 ## Flagships
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://axis-bot.app/">Axis</a></h3>
-      <p>My flagship security platform for Discord. It combines member verification, raid defense, administrative safeguards, and audit logs.</p>
-      <p>Axis can contain destructive changes and roll back server state. It correlates activity through pseudonymous identity signals and uses signed records for auditing. The service runs as a distributed cluster and is closed source.</p>
-      <a href="https://axis-bot.app/status">Service status</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://www.roblox.com/communities/12708703/StromStudios-Official-Group#!/about">StromStudios</a></h3>
-      <p>I founded the studio in 2021. We build security software and multiplayer experiences, including Axis and Infinity Fusion Center.</p>
-      <p>Infinity Fusion Center is a Roblox roleplay game about operating a reactor. Players explore the research facility, coordinate in the control room and run the reactor together.</p>
-      <a href="https://www.roblox.com/games/12310227355/Infinity-Fusion-Center-RP">Play Infinity Fusion Center</a>
-    </td>
-  </tr>
-</table>
+### [StromStudios](https://www.roblox.com/communities/12708703/StromStudios-Official-Group#!/about)
+
+I founded StromStudios in 2021. We build security software and multiplayer experiences, including Axis and Infinity Fusion Center. In our Roblox roleplay game Infinity Fusion Center, players explore a research facility, coordinate in the control room and run a reactor together.
+
+[Play Infinity Fusion Center on Roblox](https://www.roblox.com/games/12310227355/Infinity-Fusion-Center-RP)
+
+### [Axis](https://axis-bot.app/)
+
+I build Axis, a security platform for Discord with member verification, raid defense, administrative safeguards and audit logs. It can contain destructive changes and roll back server state. It correlates activity through pseudonymous identity signals and uses signed records for auditing. Axis runs as a distributed cluster and is closed source.
+
+[Service status](https://axis-bot.app/status)
+
+### Nubi
+
+<a href="https://discord.com/oauth2/authorize?client_id=1577131208951730189&amp;scope=bot%20applications.commands&amp;permissions=117760&amp;integration_type=0"><img src="assets/nubi/nubi-avatar.jpg" width="124" alt="Nubi’s avatar, a gothic anime illustration in plum and lilac"></a>
+
+Nubi is my Discord bot for outfit discovery, creator alerts and community activities. Search for a look, subscribe a channel to creator updates or track your server XP. In Radio Umbral, members tune into a daily broadcast and solve its clues together to collect illustrated postcards.
+
+[Add Nubi to Discord](https://discord.com/oauth2/authorize?client_id=1577131208951730189&scope=bot%20applications.commands&permissions=117760&integration_type=0)
 
 ## Open source
 
